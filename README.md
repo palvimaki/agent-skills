@@ -6,7 +6,7 @@ gates only, visual QA, operator communication, and session wrap-up — plus a fe
 skills for everyday agent work. Any capable agent can install each one on its own
 harness.
 
-Eighteen specs. Each file is self-contained. It opens with a dated **doctrine
+Nineteen specs. Each file is self-contained. It opens with a dated **doctrine
 version** line and a short **Contract** block: the normative core in about ten
 lines. You can judge freshness at a glance and act on the rules without reading
 the whole file. Model names, tier names and product versions are worked examples
@@ -52,6 +52,7 @@ nothing left for the operator to interpret.
 
 - **[operator-blocker.md](operator-blocker.md)** — Presents only true human gates to the operator: one evidence-backed decision per message, recommendation first, after the agent has tried every agent route itself.
 - **[session-convergence.md](session-convergence.md)** — Closes or hands off substantial work with verified state. Every loose end is fixed, given to a named owner, or raised as one explicit decision at a true human gate. Each reply ends with one sentence that says what happens next, or that the session can be archived.
+- **[proactive-context-handoff.md](proactive-context-handoff.md)**: Monitors live context window fill from session logs, winds down new child subagents at 250k tokens, and automatically passes a concise brief to a fresh interactive session at 300k tokens (well before auto-compaction) with zero copy-paste.
 - **[expert-meeting.md](expert-meeting.md)** — Runs a two-expert panel on a non-code decision, with seats chosen by route tier, and ends with one actionable recommendation, preserved dissent and durable artifacts.
 - **[content-presentation.md](content-presentation.md)** — Routes "show me" requests to the editor or to a rendered page (reviewable page, harness artifact, or browser), with a provenance label and a durable copy for deliverables.
 
